@@ -1,13 +1,13 @@
 {
-  "sourceCommit": "354550d4641b12fd56a4667047f8428252cf58b9",
+  "sourceCommit": "3195817125981cd352be41a59816ffd01aea68dc",
   "files": [
     {
       "path": "v1/ProtocolUtils-h5d79O2w.js",
       "sha256": "fd9582bdc1faa5641e261b1a6ed2480526ab92b41d50a7248a98ac4b337965b3"
     },
     {
-      "path": "v1/account-return-9f1VI6OZ.js",
-      "sha256": "45e1f4b39e6fea2f1a8e5f3b788d8fdcb35ec4bc008003a2cd8f1af636000a4f"
+      "path": "v1/account-return-CsbtoyiX.js",
+      "sha256": "4e84fed673019ff551b1862eed20af9cb8ab69d9f017d7c4ed2b5a136520a0aa"
     },
     {
       "path": "v1/assets/excellence/heart.svg",
@@ -83,7 +83,7 @@
     },
     {
       "path": "v1/oauth-callback.bundle.js",
-      "sha256": "f02b4a9060aad0e058d379077ad9006f5709093677e2677fc249795326618e7f"
+      "sha256": "6dd556b05ddd94437eb458a5d641f109e02df8b2d633984c56f05bcf068f90eb"
     },
     {
       "path": "v1/postal-codes.json",
@@ -99,15 +99,15 @@
     },
     {
       "path": "v1/twerenbold-account-embed.bundle.js",
-      "sha256": "a99f7831941df2a4f79d1ef95f9f15a2ac06eae772c492f571408816a21170c6"
+      "sha256": "a9f8ab98b78dafb32adb5e31bcc1cf95e960e9b14096a6355467f229abcbdb29"
     },
     {
-      "path": "v1/twerenbold-account-embed.entry-UyMCZI1g.js",
-      "sha256": "5bb96924bd7bd59655d5c200f1ace978cc49130ccf7220e24f304e9bd399af5c"
+      "path": "v1/twerenbold-account-embed.entry-CkQLJsVo.js",
+      "sha256": "0aee65320c522b572eb187205927febbf7f8f4f5d6a9fea2e6d7c30e85573ca2"
     },
     {
       "path": "v1/twerenbold-components.bundle.js",
-      "sha256": "4a81aa83d48d48e616cf9dc500f1dcb263df8353a5ef2dbc3717659898d49ac8"
+      "sha256": "361fcbccfc93ea086da2ed57260e57f3b3917ddc0a8b41c84881c021098f8327"
     },
     {
       "path": "v1/twerenbold-design-system.css",
