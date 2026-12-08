@@ -44,8 +44,8 @@
     "settingsSavedDescription": "Einstellungen wurden gespeichert",
     "overlayTitle": "Mein Konto",
     "overlaySubtitle": "Twerenbold Reisen Gruppe",
-    "overlayLoginTitle": "Ich habe bereits ein Kundenkonto",
-    "overlayLoginText": "Melden Sie sich mit ihrem bestehenden Kundenkonto an und nutzen Sie alle Vorteile.",
+    "overlayLoginTitle": "Ich habe bereits ein Konto",
+    "overlayLoginText": "Melden Sie sich mit Ihrem bestehenden Konto an und nutzen Sie alle Vorteile.",
     "overlayLoginBenefits": [],
     "overlayLoginButton": "Anmelden",
     "overlayRegisterTitle": "Ich benötige ein Konto",
@@ -277,8 +277,8 @@
     "autoFillerRegisterButton": "Konto erstellen",
     "autoFillerDismissButton": "Weiter ohne Konto",
     "common": {
-      "overlayLoginTitle": "Ich habe bereits ein Kundenkonto",
-      "overlayLoginText": "Melden Sie sich mit ihrem bestehenden Kundenkonto an und nutzen Sie alle Vorteile.",
+      "overlayLoginTitle": "Ich habe bereits ein Konto",
+      "overlayLoginText": "Melden Sie sich mit Ihrem bestehenden Konto an und nutzen Sie alle Vorteile.",
       "overlayLoginButton": "Anmelden",
       "overlayRegisterTitle": "Ich benötige ein Konto",
       "overlayRegisterTexts": [
