@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "92277e720ce3cf4d3b9479ad084f74b5070f69d2",
+  "sourceCommit": "fcb88b5d4f08563b6204d0eeb3e586d070b12a8e",
   "files": [
     {
       "path": "v1/ProtocolUtils-h5d79O2w.js",
@@ -99,15 +99,15 @@
     },
     {
       "path": "v1/twerenbold-account-embed.bundle.js",
-      "sha256": "d843bd7521188174da01bdea7a0319f9c3dbac9fb424b579a706841510c79d15"
+      "sha256": "8aa5ee61a770e8371cd07a868edc948d8631179132b66ac776c9ba9bdcebd698"
     },
     {
-      "path": "v1/twerenbold-account-embed.entry-iEUf91Th.js",
-      "sha256": "91419990c5aba3e0f582f31e5fd75229e2e45d61e31ed57b7e8ddc2ca1ebf140"
+      "path": "v1/twerenbold-account-embed.entry-DoAAIOtx.js",
+      "sha256": "ed20e619804eca2a911a108b82ce30c6e1fda4fe3867f0a5f1bf07b67327a66a"
     },
     {
       "path": "v1/twerenbold-components.bundle.js",
-      "sha256": "6a03e81ad09319cdc07a24e5b9696def1084c8858d2d781d4e5ca5325ff1a736"
+      "sha256": "c6fe9eb8243badcc140eb06605f22b00792558fc932914731c6a0b5118eaa091"
     },
     {
       "path": "v1/twerenbold-design-system.css",

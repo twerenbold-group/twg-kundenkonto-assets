@@ -1,4 +1,4 @@
-import { m } from "./twerenbold-account-embed.entry-iEUf91Th.js";
+import { m } from "./twerenbold-account-embed.entry-DoAAIOtx.js";
 export {
   m as TwerenboldAccountEmbed
 };
